@@ -1,0 +1,14 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6F7FA"/>
+      <stop offset="100%" stop-color="#FAFAF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <circle cx="1000" cy="150" r="220" fill="#0EA5C4" opacity="0.12"/>
+  <circle cx="150" cy="800" r="260" fill="#0EA5C4" opacity="0.10"/>
+  <rect x="80" y="740" width="64" height="64" rx="16" fill="#0EA5C4" opacity="0.9"/>
+  <text x="80" y="660" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#15161A">Water Mobile App</text>
+  <text x="80" y="700" font-family="Arial, sans-serif" font-size="22" fill="#6B6D76">Replace with a real project screenshot</text>
+</svg>
